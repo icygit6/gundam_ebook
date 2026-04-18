@@ -1,0 +1,45 @@
+name: sd_gundam_ebook
+description: SD Gundam World Sangoku Soketsuden Interactive E-Book
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  flutter_riverpod: ^2.6.1
+  cached_network_image: ^3.4.1
+  flutter_animate: ^4.5.0
+  audioplayers: ^6.1.0
+  shimmer: ^3.0.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+    image_path: assets/images/app_logo.jpg
+    background_color: "#ffffff"
+    theme_color: "#1d2330"
+  windows:
+    generate: true
+    image_path: assets/images/app_logo.jpg
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: assets/images/app_logo.jpg
+  image_path: assets/images/app_logo.jpg
+  remove_alpha_ios: true
