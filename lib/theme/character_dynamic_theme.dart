@@ -33,25 +33,6 @@ class CharacterDynamicTheme {
 }
 
 class CharacterThemeResolver {
-  static const CharacterDynamicTheme _m78Theme = CharacterDynamicTheme(
-    primary: Color(0xFFC9D1DC),
-    secondary: Color(0xFFD93A3A),
-    accent: Color(0x802C9CFF),
-    headingColor: Colors.white,
-    bodyColor: Color(0xFFEAF0F8),
-    cardColor: Color(0xCC101823),
-    cardBorder: Color(0xFF5A6A82),
-    fabBackground: Color(0xFFD93A3A),
-    fabForeground: Colors.white,
-    glassTint: Color(0xAA101A28),
-    bottomBar: Color(0xE6111C2A),
-    backgroundGradient: [
-      Color(0xFF0E141F),
-      Color(0xFF2E394A),
-      Color(0xFF4B1111),
-    ],
-  );
-
   static const CharacterDynamicTheme _shuTheme = CharacterDynamicTheme(
     primary: Color(0xFF2EA85A),
     secondary: Color(0xFF1A4E2F),
@@ -129,10 +110,6 @@ class CharacterThemeResolver {
   );
 
   static CharacterDynamicTheme resolve(Character character) {
-    if (_isM78Signature(character)) {
-      return _m78Theme;
-    }
-
     switch (character.faction) {
       case Faction.shu:
         return _shuTheme;
@@ -143,12 +120,5 @@ class CharacterThemeResolver {
       case Faction.others:
         return _othersTheme;
     }
-  }
-
-  static bool _isM78Signature(Character character) {
-    final probe =
-        '${character.name} ${character.model} ${character.description}'
-            .toLowerCase();
-    return probe.contains('m78') || probe.contains('ultra');
   }
 }

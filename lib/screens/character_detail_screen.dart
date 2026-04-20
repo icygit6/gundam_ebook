@@ -417,12 +417,6 @@ class CharacterDetailScreen extends ConsumerWidget {
   }
 
   String _buildHomeWorld(Character value) {
-    final probe =
-        '${value.name} ${value.model} ${value.description}'.toLowerCase();
-    if (probe.contains('m78') || probe.contains('ultra')) {
-      return 'Planet M78';
-    }
-
     switch (value.faction) {
       case Faction.shu:
         return 'Shu Area - Dragons Watch Territory';
